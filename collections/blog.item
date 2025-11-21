@@ -1,0 +1,23 @@
+<section class="blog-item">
+	{.section item}
+	<article class="entry {@|item-classes} clear" id="article-{id}" data-item-id="{id}">
+		<div class="entry-title-wrapper">
+			<h1 data-content-field="title" class="entry-title">{title}</h1>
+		</div>
+		<div class="entry-content">
+			{.section body}
+				{@}
+			{.end}
+			{.if postItemInjectCode}
+			<div class="entry-injection">
+				{postItemInjectCode}
+			</div>
+			{.end}
+			<p class="date">
+				<time class="published" datetime="{addedOn|date %F}">{addedOn|date %B %e, %Y}</time>
+			</p>
+			<p class="social">{@|social-button-inline}<!--{@|like-button}--></p>
+		</div>
+	</article>
+	{.end}
+</section>

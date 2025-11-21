@@ -1,0 +1,46 @@
+<!-- MAIN CONTENT / WORK LIST -->
+<section class="work-list">
+	<div class="sqs-layout sqs-grid-12 columns-12" data-type="page" data-updated-on="" id="">
+		<div class="row sqs-row" id="">
+			<!--
+			{.section categoryFilter}
+				{.equal? categoryFilter "Furniture"}
+					<p class="filter">{@|safe} ({@})</p>
+				{.end}
+				{.equal? categoryFilter "Homes"}
+					<p class="filter">{@|safe} ({@})</p>
+				{.end}
+				{.equal? categoryFilter "Offices"}
+					<p class="filter">{@|safe} ({@})</p>
+				{.end}
+				{.equal? categoryFilter "R&D"}
+					<p class="filter">{@|safe} ({@})</p>
+				{.end}
+				{.equal? categoryFilter "Retail"}
+					<p class="filter">{@|safe} ({@})</p>
+				{.end}
+			{.end}
+			-->
+			{.repeated section items}
+			<div class="col sqs-col-4 span-4">
+				<div class="sqs-block image-block sqs-block-image" data-block-type="5">
+					<div class="sqs-block-content">
+						<div class="image-block-outer-wrapper layout-caption-overlay-hover">
+							<div class="intrinsic" style="max-width:1039.0px;">
+								{.main-image?}
+								<a href="{fullUrl}">
+									<img src="{fullUrl}?format=300w" style="width: 100%; max-width: 100%;" />
+								</a>
+								{.end}
+								<div class="image-caption-wrapper">
+									<div class="image-caption"><p><strong>{title}</strong>{.excerpt?}<br />{@}{.end}</p></div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			{.end}
+		</div>
+	</div>
+</section>

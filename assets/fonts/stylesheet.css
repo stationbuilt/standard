@@ -1,0 +1,79 @@
+/*
+ * Legal Disclaimer
+ *
+ * These Fonts are licensed only for use on these domains and their subdomains:
+ * www.standardarchitecture.com
+ *
+ * It is illegal to download or use them on other websites.
+ *
+ * While the @font-face statements below may be modified by the client, this
+ * disclaimer may not be removed.
+ *
+ * Lineto.com, 2014
+ */
+
+@font-face {
+    font-family: "Akkurat-Light";
+    src:url("fonts/lineto-akkurat-light.eot");
+    src:url("fonts/lineto-akkurat-light.eot?#iefix") format("embedded-opentype"),
+        url("fonts/lineto-akkurat-light.woff") format("woff"),
+        url("fonts/lineto-akkurat-light.ttf") format("truetype"),
+        url("fonts/lineto-akkurat-light.svg#lineto-akkurat-light") format("svg");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Akkurat-Regular";
+    src:url("fonts/lineto-akkurat-regular.eot");
+    src:url("fonts/lineto-akkurat-regular.eot?#iefix") format("embedded-opentype"),
+        url("fonts/lineto-akkurat-regular.woff") format("woff"),
+        url("fonts/lineto-akkurat-regular.ttf") format("truetype"),
+        url("fonts/lineto-akkurat-regular.svg#lineto-akkurat-regular") format("svg");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Akkurat-Lightitalic";
+    src:url("fonts/lineto-akkurat-lightitalic.eot");
+    src:url("fonts/lineto-akkurat-lightitalic.eot?#iefix") format("embedded-opentype"),
+        url("fonts/lineto-akkurat-lightitalic.woff") format("woff"),
+        url("fonts/lineto-akkurat-lightitalic.ttf") format("truetype"),
+        url("fonts/lineto-akkurat-lightitalic.svg#lineto-akkurat-lightitalic") format("svg");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Akkurat-Italic";
+    src:url("fonts/lineto-akkurat-italic.eot");
+    src:url("fonts/lineto-akkurat-italic.eot?#iefix") format("embedded-opentype"),
+        url("fonts/lineto-akkurat-italic.woff") format("woff"),
+        url("fonts/lineto-akkurat-italic.ttf") format("truetype"),
+        url("fonts/lineto-akkurat-italic.svg#lineto-akkurat-italic") format("svg");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Akkurat-Bold";
+    src:url("fonts/lineto-akkurat-bold.eot");
+    src:url("fonts/lineto-akkurat-bold.eot?#iefix") format("embedded-opentype"),
+        url("fonts/lineto-akkurat-bold.woff") format("woff"),
+        url("fonts/lineto-akkurat-bold.ttf") format("truetype"),
+        url("fonts/lineto-akkurat-bold.svg#lineto-akkurat-bold") format("svg");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Akkurat-Bolditalic";
+    src:url("fonts/lineto-akkurat-bolditalic.eot");
+    src:url("fonts/lineto-akkurat-bolditalic.eot?#iefix") format("embedded-opentype"),
+        url("fonts/lineto-akkurat-bolditalic.woff") format("woff"),
+        url("fonts/lineto-akkurat-bolditalic.ttf") format("truetype"),
+        url("fonts/lineto-akkurat-bolditalic.svg#lineto-akkurat-bolditalic") format("svg");
+    font-weight: normal;
+    font-style: normal;
+}

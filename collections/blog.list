@@ -1,0 +1,34 @@
+<section class="blog-list">
+	{.repeated section items}  
+	<article class="entry cf {@|item-classes}" id="article-{id}" data-item-id="{id}">
+		<div class="entry-title-wrapper">
+			<h3 data-content-field="title" class="entry-title">
+				{.passthrough?}<a href="{sourceUrl}" class="entry-title-passthrough" target="_blank">{title}</a>
+				{.or}<a href="{fullUrl}">{title}</a>{.end}
+			</h3>
+			<p class="date"><time class="published" datetime="{addedOn|date %F}">{addedOn|date %B %e, %Y}</time></p>
+			<p class="social">{@|social-button-inline}<!--{@|like-button}--></p>
+		</div>
+		<div class="entry-content">
+			{.main-image?}
+			<div class="main-image-wrapper">
+				<a href="{fullUrl}"><div class="main-image content-fill"><img {@|image-meta} /></div></a>
+			</div>
+			{.end}
+			{.excerpt?}
+				{excerpt}
+			{.or}
+				{.section body}
+					{@}
+				{.end}
+			{.end}
+			<p class="entry-more-link"><a href="{fullUrl}">Read More</a></p>
+			{.if postItemInjectCode}
+			<div class="entry-injection">
+				{postItemInjectCode}
+			</div>
+			{.end}
+		</div>
+	</article>
+	{.end}
+</section>
